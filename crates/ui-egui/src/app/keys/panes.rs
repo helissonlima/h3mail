@@ -1,6 +1,7 @@
 //! F6 and Shift+F6: from pane to pane, as in Outlook (issue #175). The keyboard goes to the
-//! folders, the message list, the reading pane, the To-Do Bar and the ribbon in turn, so a
-//! screen reader's user can get to each without going through every control on the way with Tab.
+//! folders, the message list, the reading pane, the To-Do Bar, the assistant and the ribbon in
+//! turn, so a screen reader's user can get to each without going through every control on the way
+//! with Tab.
 
 use crate::*;
 
@@ -12,11 +13,13 @@ pub(crate) enum Pane {
     /// The reading pane, or Calendar's, People's, Tasks' or Notes' own.
     Reading,
     TodoBar,
+    /// The assistant, beside whatever is shown.
+    Assistant,
     /// The top bar and the ribbon under it.
     Bars,
 }
 
-const ORDER: [Pane; 5] = [Pane::Folders, Pane::List, Pane::Reading, Pane::TodoBar, Pane::Bars];
+const ORDER: [Pane; 6] = [Pane::Folders, Pane::List, Pane::Reading, Pane::TodoBar, Pane::Assistant, Pane::Bars];
 
 impl MailApp {
     /// F6 (`back`: Shift+F6): the keyboard to the next pane drawn last frame that has a control

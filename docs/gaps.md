@@ -228,6 +228,11 @@ Test builds update themselves ([how test builds update](updates.md)). These part
 - **Cause:** The accounts kept from agents are the person's own setting, by account; a profile
   names domains, and isn't read where that setting is checked yet.
 
+- **Impact:** The **Assistant** isn't in the browser, and answers only from Claude Code or Gemini: no
+  model running on this computer.
+- **Workaround:** Connect another assistant through [MailCraft's MCP server](mcp.md).
+- **Cause:** A page can't start Claude Code, and Gemini's key would be kept in the page.
+
 ### 16. An organisation's profile: what isn't done yet
 
 - **Impact:** A profile can't set the interface's font, nor point updates at a mirror of the

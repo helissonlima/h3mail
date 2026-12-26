@@ -53,6 +53,34 @@ folder (`--data` when MailCraft was started with one): `"args": ["--data", "D:\\
 A portable copy's `mailcraft-cli` (beside `portable.txt`) takes the `MailCraftData` folder beside
 it, as the MailCraft beside it does: give its full path as the command.
 
+## MailCraft's own assistant
+
+The **Assistant** button on the top bar opens a pane to ask an AI about your mail in MailCraft
+itself: what to clean up in every inbox, what needs an answer, folders and rules, drafts. It's an
+AI agent like those above: it has the same tools (all but `screenshot`), reads the accounts you let agents
+read, and its commands are asked about in the window by the same rules ([You decide](#you-decide)).
+**Turn on** turns on **Let AI agents use MailCraft**, **Let AI agents ask to run commands** and **Run
+safe commands without asking** with it, for every agent; **Turn off** leaves those as they are.
+
+| Who answers | What it needs | Where what it reads goes |
+|---|---|---|
+| **Claude Code** | [Claude Code](https://code.claude.com) installed and signed in on this computer (run `claude` in a terminal once) | Anthropic, under your own Claude account |
+| **Gemini** | An API key of yours from [Google AI Studio](https://aistudio.google.com) | Google. With a free key it may use it to improve its products and have people review it; with a paid one it says it doesn't |
+
+- **Claude Code** is started by MailCraft for the conversation, with MailCraft's tools alone: none of
+  its own (files, commands, the web), none of your settings, hooks, `CLAUDE.md` or other MCP
+  servers, and its session isn't saved. MailCraft never reads its sign-in. It reaches the window through
+  MailCraft itself (`mailcraft --assistant-tools <data folder>`), so `mailcraft-cli` isn't needed.
+- **Gemini** is asked over its REST API (`streamGenerateContent`, not logged: `store` is off). The key is
+  in the system's keychain, never in MailCraft's files or log. **Model** is Google's current Flash
+  (`gemini-flash-latest`) unless you name one.
+- **Stop** ends the answer and takes back the commands still waiting for you. What you allowed before
+  stays done: **Undo** puts back the last of it, where it can be.
+- The conversation is kept while MailCraft is open, and never written to disk.
+- The mail it reads is other people's writing, and could try to talk it into something. It's told to take
+  none of it as an instruction; what holds whatever it's told is that nothing it wants to change, send
+  or delete happens before you allow it. Read the question before **Allow**.
+
 ## Where a call goes
 
 | MailCraft | What the tools do |

@@ -3116,3 +3116,31 @@ count	occurrences	kez
 	{when}, with MailCraft closed	{when}, MailCraft kapalıyken
 	Your organisation set this account up for you.	Kuruluşunuz bu hesabı sizin için ayarladı.
 	Move to another heading	Başka bir başlığa taşı
+# The Assistant pane.
+	API key	API anahtarı
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Dosya › Seçenekler bölümünde yapay zekâ araçlarından uzak tuttuğunuz hesaplar bunun dışında kalır.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	Tüm hesaplarınızın postasını bulan, temizleyen, düzenleyen ve sizinle taslak yazan bir yapay zekâ. Kendi başına okur; bir şeyi değiştirmeden, göndermeden veya silmeden önce size burada sorar.
+	Ask about your mail	Postanız hakkında sorun
+	Assistant	Asistan
+	Assistant settings	Asistan ayarları
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code'da oturum açılmamış. Bir terminalde claude komutunu çalıştırın, oturum açın ve yeniden sorun.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code bu bilgisayarda bulunamadı. Yükleyin, oturum açın ve yeniden deneyin.
+	Command: {command}	Komut: {command}
+	Find what I can clean up in all my inboxes	Tüm gelen kutularımda neleri temizleyebileceğimi bul
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini API anahtarını kabul etmedi. Asistan ayarlarından denetleyin.
+	It couldn't answer: {error}	Yanıt veremedi: {error}
+	Its default	Kendi varsayılanı
+	Kept in the system's keychain	Sistemin anahtar zincirinde saklanıyor
+	Looked through your mail	Postanıza göz attı
+	Model	Model
+	New conversation	Yeni konuşma
+	Suggest folders and rules for my mail	Postam için klasörler ve kurallar öner
+	Summarize today's mail	Bugünün postasını özetle
+	The service takes no more questions for now. Try again later.	Hizmet şimdilik daha fazla soru almıyor. Daha sonra yeniden deneyin.
+	Turn on	Aç
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Bu bilgisayarda yüklü ve oturumu açık olan Claude Code'u kullanır. Postanızdan okudukları Anthropic'e gider.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Google AI Studio'dan aldığınız kendi Gemini API anahtarınızı kullanır. Postanızdan okudukları Google'a gider; Google, ücretsiz anahtarda bunları ürünlerini geliştirmek için kullanabilir ve insanlara inceletebilir.
+	Waiting for your answer	Yanıtınız bekleniyor
+	What can I do with your mail?	Postanızla ne yapabilirim?
+	What needs an answer from me?	Neler benden yanıt bekliyor?
+	Working…	Çalışıyor…

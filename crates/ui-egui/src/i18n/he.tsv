@@ -3111,3 +3111,31 @@ count	occurrences	פעמים
 	{when}, with MailCraft closed	{when}, כש-MailCraft סגור
 	Your organisation set this account up for you.	הארגון שלך הגדיר עבורך את החשבון הזה.
 	Move to another heading	העברה לכותרת אחרת
+# The Assistant pane.
+	API key	מפתח API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	חשבונות שלא נתת לסוכני בינה מלאכותית לקרוא, בקובץ › אפשרויות, נשארים מחוץ לזה.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	בינה מלאכותית שמאתרת, מנקה ומסדרת את הדואר של כל החשבונות שלך, וכותבת איתך טיוטות. היא קוראת בעצמה, ושואלת אותך כאן לפני שהיא משנה, שולחת או מוחקת משהו.
+	Ask about your mail	אפשר לשאול על הדואר שלך
+	Assistant	עוזר
+	Assistant settings	הגדרות העוזר
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code אינו מחובר. יש להפעיל claude במסוף, להתחבר ולשאול שוב.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code לא נמצא במחשב הזה. יש להתקין אותו, להתחבר ולנסות שוב.
+	Command: {command}	פקודה: {command}
+	Find what I can clean up in all my inboxes	מה אפשר לנקות בכל תיבות הדואר הנכנס שלי
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini לא קיבל את מפתח ה-API. יש לבדוק אותו בהגדרות העוזר.
+	It couldn't answer: {error}	לא ניתן היה לענות: {error}
+	Its default	ברירת המחדל שלו
+	Kept in the system's keychain	שמור במחזיק המפתחות של המערכת
+	Looked through your mail	הדואר שלך נבדק
+	Model	מודל
+	New conversation	שיחה חדשה
+	Suggest folders and rules for my mail	הצעות לתיקיות ולכללים עבור הדואר שלי
+	Summarize today's mail	סיכום הדואר של היום
+	The service takes no more questions for now. Try again later.	השירות אינו מקבל שאלות נוספות כרגע. יש לנסות שוב מאוחר יותר.
+	Turn on	הפעלה
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	משתמש ב-Claude Code שמותקן ומחובר במחשב הזה. מה שהוא קורא מהדואר שלך נשלח אל Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	משתמש במפתח ה-API שלך ל-Gemini, מ-Google AI Studio. מה שהוא קורא מהדואר שלך נשלח אל Google, שעם מפתח חינמי רשאית להשתמש בו לשיפור מוצריה ולתת לאנשים לעיין בו.
+	Waiting for your answer	ממתין לתשובתך
+	What can I do with your mail?	מה אפשר לעשות עם הדואר שלך?
+	What needs an answer from me?	מה מחכה לתשובה ממני?
+	Working…	בעבודה…

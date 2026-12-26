@@ -3111,3 +3111,31 @@ count	occurrences	forekomster
 	{when}, with MailCraft closed	{when}, mens MailCraft var lukket
 	Your organisation set this account up for you.	Din organisation har konfigureret denne konto for dig.
 	Move to another heading	Flyt til en anden overskrift
+# The Assistant pane.
+	API key	API-nøgle
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Konti, du ikke lader AI-agenter læse under Filer › Indstillinger, holdes udenfor.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	En AI, der finder, rydder op i og ordner mailen på alle dine konti og skriver kladder sammen med dig. Den læser på egen hånd og spørger dig her, før den ændrer, sender eller sletter noget.
+	Ask about your mail	Spørg om din mail
+	Assistant	Assistent
+	Assistant settings	Assistentens indstillinger
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code er ikke logget ind. Kør claude i en terminal, log ind, og spørg igen.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code blev ikke fundet på denne computer. Installer det, log ind, og prøv igen.
+	Command: {command}	Kommando: {command}
+	Find what I can clean up in all my inboxes	Find det, jeg kan rydde op i i alle mine indbakker
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini godtog ikke API-nøglen. Kontrollér den i assistentens indstillinger.
+	It couldn't answer: {error}	Den kunne ikke svare: {error}
+	Its default	Dens standard
+	Kept in the system's keychain	Gemt i systemets nøglering
+	Looked through your mail	Kiggede din mail igennem
+	Model	Model
+	New conversation	Ny samtale
+	Suggest folders and rules for my mail	Foreslå mapper og regler til min mail
+	Summarize today's mail	Opsummer dagens mail
+	The service takes no more questions for now. Try again later.	Tjenesten tager ikke imod flere spørgsmål lige nu. Prøv igen senere.
+	Turn on	Slå til
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Bruger den Claude Code, der er installeret og logget ind på denne computer. Det, den læser af din mail, sendes til Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Bruger din egen Gemini-API-nøgle fra Google AI Studio. Det, den læser af din mail, sendes til Google, som med en gratis nøgle må bruge det til at forbedre sine produkter og lade mennesker gennemgå det.
+	Waiting for your answer	Venter på dit svar
+	What can I do with your mail?	Hvad kan jeg gøre med din mail?
+	What needs an answer from me?	Hvad mangler et svar fra mig?
+	Working…	Arbejder…

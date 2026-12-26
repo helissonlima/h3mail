@@ -3112,3 +3112,31 @@ count	occurrences	回
 	{when}, with MailCraft closed	{when}（MailCraft は閉じた状態）
 	Your organisation set this account up for you.	このアカウントは組織によって設定されています。
 	Move to another heading	別の見出しに移動
+# The Assistant pane.
+	API key	API キー
+	Accounts you keep from AI agents, in File › Options, stay out of it.	[ファイル] › [オプション] で AI エージェントに読ませないアカウントは対象外です。
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	すべてのアカウントのメールを探し、片付け、整理し、下書きも一緒に書く AI です。読むのは自動で行い、変更、送信、削除の前には必ずここで確認します。
+	Ask about your mail	メールについて質問する
+	Assistant	アシスタント
+	Assistant settings	アシスタントの設定
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code がサインインしていません。ターミナルで claude を実行してサインインし、もう一度質問してください。
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	このコンピューターに Claude Code が見つかりませんでした。インストールしてサインインし、もう一度お試しください。
+	Command: {command}	コマンド: {command}
+	Find what I can clean up in all my inboxes	すべての受信トレイで片付けられるものを探して
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini が API キーを受け付けませんでした。アシスタントの設定で確認してください。
+	It couldn't answer: {error}	回答できませんでした: {error}
+	Its default	既定のモデル
+	Kept in the system's keychain	システムのキーチェーンに保存されています
+	Looked through your mail	メールを調べました
+	Model	モデル
+	New conversation	新しい会話
+	Suggest folders and rules for my mail	メール用のフォルダーとルールを提案して
+	Summarize today's mail	今日のメールを要約して
+	The service takes no more questions for now. Try again later.	サービスは現在これ以上の質問を受け付けていません。後でもう一度お試しください。
+	Turn on	オンにする
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	このコンピューターにインストールされ、サインイン済みの Claude Code を使います。読み取ったメールの内容は Anthropic に送られます。
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Google AI Studio で取得した自分の Gemini API キーを使います。読み取ったメールの内容は Google に送られます。無料のキーの場合、Google は製品の改善に使い、人が確認することがあります。
+	Waiting for your answer	回答を待っています
+	What can I do with your mail?	メールについて何をしましょうか?
+	What needs an answer from me?	私の返信が必要なものは?
+	Working…	作業中…

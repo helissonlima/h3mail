@@ -132,6 +132,8 @@ pub enum Icon {
     News,
     /// A plus in a small square, as a tree's (a group opened into its people, issue #321).
     Expand,
+    /// A four-pointed spark, and a small one beside it (the assistant).
+    Assistant,
 }
 
 struct Pen<'a> {
@@ -569,6 +571,12 @@ pub fn paint(p: &Painter, rect: Rect, icon: Icon, color: Color32) {
         Icon::Done => {
             // A tick, its short stroke down to the left of its foot.
             pen.line(&[(2.5, 8.6), (6.2, 12.3), (13.5, 3.7)]);
+        }
+        Icon::Assistant => {
+            // A spark with four points, its sides drawn in, and a small one above it.
+            pen.closed(&[(6.5, 3.0), (7.9, 7.6), (12.5, 9.0), (7.9, 10.4), (6.5, 15.0), (5.1, 10.4), (0.5, 9.0), (5.1, 7.6)]);
+            pen.line(&[(12.8, 1.0), (12.8, 5.4)]);
+            pen.line(&[(10.6, 3.2), (15.0, 3.2)]);
         }
         Icon::Smile => {
             // A round face: two eyes, and a smile below them.

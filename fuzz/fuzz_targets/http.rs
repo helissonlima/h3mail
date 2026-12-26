@@ -2,7 +2,7 @@
 //! the end of the connection), an event stream (JMAP push), a download's `Content-Range`; and
 //! what the updater reads from GitHub: the release list, a `SHA256SUMS.txt`, the quota header
 //! and release tags; and a mail service's autoconfig file (its servers, calendars and pages of
-//! help).
+//! help); and Gemini's answers to the assistant.
 #![no_main]
 
 use std::io::{Read, Write};
@@ -58,6 +58,8 @@ fuzz_target!(|data: &[u8]| {
         let mut events = http::EventStream::new(Server { data: body, step }, chunked);
         while let Ok(Some(_)) = events.next(std::time::Duration::ZERO) {}
     }
+    // Gemini's answer to the assistant, a stream of events too.
+    let _ = mailcraft_net::gemini::read_answer(body);
     if let Ok(text) = std::str::from_utf8(body) {
         let _ = updates::content_range(text);
         let _ = updates::parse(text, Some("-windows-x64.msi"));

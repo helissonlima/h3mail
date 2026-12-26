@@ -9,7 +9,9 @@
 //! `ui.addAccount` (optionally `={"email":…,"advanced":true,"graph":true}`, `"pop":true` or
 //! `"calendarOnly":true`), `ui.newEvent`,
 //! `ui.newContact`, `ui.newTask`, `ui.openTask` (`={"uid":…}`) and `ui.person`
-//! (`={"email":…}`, everything with someone) open those dialogs.
+//! (`={"email":…}`, everything with someone) open those dialogs, `ui.assistant` the Assistant pane.
+//! `--assistant-tools <data folder>` opens no window: it's what the assistant's Claude Code starts
+//! to reach the one open (`desktop/assistant/tools.rs`).
 #![cfg_attr(all(target_os = "windows", not(debug_assertions)), windows_subsystem = "windows")]
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
@@ -317,6 +319,15 @@ fn main() -> eframe::Result {
     let (args, opened) = args::opened(args);
     if args.iter().any(|a| a == "--version" || a == "-V") {
         say_out(&args::version_line());
+        return Ok(());
+    }
+    // Started by the assistant's Claude Code, to reach the open window: no window of its own.
+    if let [first, root] = args.as_slice()
+        && first == desktop::assistant::TOOLS_ARG
+    {
+        if let Err(e) = desktop::assistant::serve_tools(PathBuf::from(root)) {
+            eprintln!("{e}");
+        }
         return Ok(());
     }
     // Asking how to start it prints that, and no window opens.
@@ -659,6 +670,11 @@ fn run(options: eframe::NativeOptions, started: Started) -> eframe::Result {
                         x11,
                         clicks: desktop::notified::Clicks::waking(ctx),
                         root: root.clone(),
+                        assistant: root.clone().map(|r| {
+                            let ctx = ctx.clone();
+                            let service = if app_portable { secrets::PORTABLE_SERVICE } else { secrets::SERVICE };
+                            desktop::assistant::Host::new(r, service, Arc::new(move || mailcraft_ui_egui::wake(&ctx)))
+                        }),
                         ..Default::default()
                     }),
                 );

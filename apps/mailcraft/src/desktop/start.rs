@@ -99,6 +99,11 @@ pub(crate) fn commands(app: &mut MailApp, args: &[String]) {
             "ui.categories" => app.ui.dialog = Some(mailcraft_ui_egui::Dialog::Categories),
             // The Activity panel open, as its button opens it.
             "ui.activity" => app.open_activity(),
+            // The Assistant pane open, as its button opens it, and a question asked (`{"ask": …}`).
+            "ui.assistant" => {
+                app.toggle_assistant();
+                app.ask_assistant(p.get("ask").and_then(|v| v.as_str()).unwrap_or_default());
+            }
             "ui.nameKeyword" => {
                 let k = p.get("keyword").and_then(|v| v.as_str()).unwrap_or_default();
                 app.ui.dialog = Some(mailcraft_ui_egui::Dialog::name_keyword(k));

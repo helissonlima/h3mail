@@ -366,6 +366,7 @@ impl MailApp {
         self.show_finished_import();
         self.step_search(&ctx);
         self.follow_compaction(&ctx);
+        self.follow_assistant();
         self.take_body();
         self.settle_composes(&ctx);
         // Again after `logic`'s: the title follows what this frame opened.
@@ -639,6 +640,7 @@ impl MailApp {
             if expanded == self.session.prefs.folder_pane_minimized {
                 acts.push(Action::Run("view.folderPane", json!({"minimized": !expanded})));
             }
+            self.assistant_pane(ui);
             let pane = self.session.prefs.reading_pane;
             if module == Module::Mail {
                 // Beside the mail, at the window's end, while what's read keeps its room.

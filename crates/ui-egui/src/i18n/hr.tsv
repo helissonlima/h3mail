@@ -3129,3 +3129,31 @@ letter	Sun	Ne
 	{when}, with MailCraft closed	{when}, dok je MailCraft bio zatvoren
 	Your organisation set this account up for you.	Vaša je organizacija postavila ovaj račun za vas.
 	Move to another heading	Premjesti pod drugi naslov
+# The Assistant pane.
+	API key	API ključ
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Računi koje ne dajete AI agentima na čitanje, u Datoteka › Mogućnosti, ostaju izvan toga.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	AI koji pronalazi, čisti i slaže poštu svih vaših računa te s vama piše skice. Čita samostalno, a ovdje vas pita prije nego što nešto promijeni, pošalje ili izbriše.
+	Ask about your mail	Pitajte o svojoj pošti
+	Assistant	Pomoćnik
+	Assistant settings	Postavke pomoćnika
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code nije prijavljen. Pokrenite claude u terminalu, prijavite se i pitajte ponovno.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code nije pronađen na ovom računalu. Instalirajte ga, prijavite se i pokušajte ponovno.
+	Command: {command}	Naredba: {command}
+	Find what I can clean up in all my inboxes	Pronađi što mogu počistiti u svoj ulaznoj pošti
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini nije prihvatio API ključ. Provjerite ga u postavkama pomoćnika.
+	It couldn't answer: {error}	Nije mogao odgovoriti: {error}
+	Its default	Njegov zadani
+	Kept in the system's keychain	Čuva se u privjesku ključeva sustava
+	Looked through your mail	Pregledao je vašu poštu
+	Model	Model
+	New conversation	Novi razgovor
+	Suggest folders and rules for my mail	Predloži mape i pravila za moju poštu
+	Summarize today's mail	Sažmi današnju poštu
+	The service takes no more questions for now. Try again later.	Usluga zasad ne prima više pitanja. Pokušajte ponovno kasnije.
+	Turn on	Uključi
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Koristi Claude Code instaliran i prijavljen na ovom računalu. Ono što pročita iz vaše pošte odlazi Anthropicu.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Koristi vaš vlastiti Gemini API ključ iz usluge Google AI Studio. Ono što pročita iz vaše pošte odlazi Googleu, koji uz besplatni ključ to smije koristiti za poboljšanje svojih proizvoda i dati ljudima na pregled.
+	Waiting for your answer	Čeka vaš odgovor
+	What can I do with your mail?	Što mogu učiniti s vašom poštom?
+	What needs an answer from me?	Što čeka moj odgovor?
+	Working…	Radi…

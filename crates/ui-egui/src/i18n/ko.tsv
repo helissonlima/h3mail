@@ -3115,3 +3115,31 @@ count	occurrences	회
 	{when}, with MailCraft closed	{when}, MailCraft가 닫힌 상태
 	Your organisation set this account up for you.	조직에서 이 계정을 설정해 두었습니다.
 	Move to another heading	다른 머리글로 이동
+# The Assistant pane.
+	API key	API 키
+	Accounts you keep from AI agents, in File › Options, stay out of it.	파일 › 옵션에서 AI 에이전트가 읽지 못하게 한 계정은 제외됩니다.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	모든 계정의 메일을 찾고 정리하고 분류하며 초안도 함께 쓰는 AI입니다. 읽기는 스스로 하고, 무엇이든 변경하거나 보내거나 삭제하기 전에는 여기에서 묻습니다.
+	Ask about your mail	메일에 대해 물어보세요
+	Assistant	도우미
+	Assistant settings	도우미 설정
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code에 로그인되어 있지 않습니다. 터미널에서 claude를 실행해 로그인한 다음 다시 물어보세요.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	이 컴퓨터에서 Claude Code를 찾을 수 없습니다. 설치하고 로그인한 다음 다시 시도하세요.
+	Command: {command}	명령: {command}
+	Find what I can clean up in all my inboxes	모든 받은 편지함에서 정리할 수 있는 것을 찾아 줘
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini가 API 키를 받아들이지 않았습니다. 도우미 설정에서 확인하세요.
+	It couldn't answer: {error}	답할 수 없었습니다: {error}
+	Its default	기본 모델
+	Kept in the system's keychain	시스템 키체인에 보관됨
+	Looked through your mail	메일을 살펴봄
+	Model	모델
+	New conversation	새 대화
+	Suggest folders and rules for my mail	내 메일에 맞는 폴더와 규칙을 제안해 줘
+	Summarize today's mail	오늘 메일을 요약해 줘
+	The service takes no more questions for now. Try again later.	지금은 서비스가 더 이상 질문을 받지 않습니다. 나중에 다시 시도하세요.
+	Turn on	켜기
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	이 컴퓨터에 설치되어 로그인된 Claude Code를 사용합니다. 읽은 메일 내용은 Anthropic으로 전송됩니다.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Google AI Studio에서 받은 본인의 Gemini API 키를 사용합니다. 읽은 메일 내용은 Google로 전송되며, 무료 키인 경우 Google이 제품 개선에 사용하고 사람이 검토할 수 있습니다.
+	Waiting for your answer	답을 기다리는 중
+	What can I do with your mail?	메일로 무엇을 도와드릴까요?
+	What needs an answer from me?	내가 답해야 할 메일은?
+	Working…	작업 중…

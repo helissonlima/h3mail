@@ -3960,6 +3960,7 @@ dependencies = [
  "craft-atomic",
  "craft-control",
  "craft-font-catalog",
+ "craft-mcp-server",
  "craft-quit",
  "drag",
  "eframe",

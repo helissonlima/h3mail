@@ -5,6 +5,7 @@
 use super::*;
 
 pub(crate) mod agents;
+pub(crate) mod assistant;
 pub(crate) mod boot;
 pub(crate) mod fonts;
 mod lanes;
@@ -68,6 +69,8 @@ pub(crate) struct Desktop {
     /// The data folder this MailCraft runs on, which a launch hands what it opens to: a
     /// notification's link reaches this one when it starts on it (issue #273).
     pub(crate) root: Option<PathBuf>,
+    /// Who answers in the Assistant pane; none without a data folder to reach the window by.
+    pub(crate) assistant: Option<assistant::Host>,
 }
 
 impl Desktop {
@@ -144,6 +147,9 @@ impl Services for Desktop {
         #[cfg(windows)]
         self.text.read_windows();
         self.text.scale()
+    }
+    fn assistant(&mut self) -> Option<&mut dyn mailcraft_ui_egui::assistant::Assistant> {
+        self.assistant.as_mut().map(|a| a as _)
     }
     fn take_ui_font(&mut self) -> Option<mailcraft_ui_egui::theme::UiFont> {
         self.text.take_font()

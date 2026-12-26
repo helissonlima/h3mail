@@ -3129,3 +3129,31 @@ count	occurrences	повторений
 	{when}, with MailCraft closed	{when}, MailCraft закрыт
 	Your organisation set this account up for you.	Ваша организация настроила для вас эту учётную запись.
 	Move to another heading	Переместить под другой заголовок
+# The Assistant pane.
+	API key	Ключ API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Учётные записи, закрытые от ИИ-агентов в меню «Файл › Параметры», не затрагиваются.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	ИИ, который находит, чистит и упорядочивает почту всех ваших учётных записей и пишет с вами черновики. Он читает сам, а прежде чем что-то изменить, отправить или удалить, спрашивает вас здесь.
+	Ask about your mail	Спросите о своей почте
+	Assistant	Помощник
+	Assistant settings	Параметры помощника
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	В Claude Code не выполнен вход. Запустите claude в терминале, войдите и спросите снова.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code не найден на этом компьютере. Установите его, войдите и повторите попытку.
+	Command: {command}	Команда: {command}
+	Find what I can clean up in all my inboxes	Найди, что можно убрать во всех моих папках «Входящие»
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini не принял ключ API. Проверьте его в параметрах помощника.
+	It couldn't answer: {error}	Не удалось ответить: {error}
+	Its default	По умолчанию
+	Kept in the system's keychain	Хранится в связке ключей системы
+	Looked through your mail	Просмотрена ваша почта
+	Model	Модель
+	New conversation	Новая беседа
+	Suggest folders and rules for my mail	Предложи папки и правила для моей почты
+	Summarize today's mail	Подведи итог сегодняшней почты
+	The service takes no more questions for now. Try again later.	Служба пока не принимает новые вопросы. Повторите попытку позже.
+	Turn on	Включить
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Использует Claude Code, установленный на этом компьютере, с выполненным входом. То, что он читает из вашей почты, отправляется в Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Использует ваш собственный ключ API Gemini из Google AI Studio. То, что он читает из вашей почты, отправляется в Google, который при бесплатном ключе может использовать это для улучшения своих продуктов и показывать проверяющим людям.
+	Waiting for your answer	Ожидает вашего ответа
+	What can I do with your mail?	Что можно сделать с вашей почтой?
+	What needs an answer from me?	Что ждёт моего ответа?
+	Working…	Выполняется…

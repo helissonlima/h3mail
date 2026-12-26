@@ -231,35 +231,14 @@ impl Tools for MailTools {
     }
 
     fn list(&mut self) -> Vec<Value> {
-        let mut tools = mailcraft_engine::agents::agent_tool_list();
-        let read = |name: &str, title: &str, desc: &str, schema: Value| {
-            json!({"name": name, "title": title, "description": desc, "inputSchema": schema,
-                   "annotations": {"title": title, "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false}})
-        };
-        let none = json!({"type": "object", "properties": {}, "additionalProperties": false});
+        let mut tools = mailcraft_engine::agents::assistant::tools();
         tools.push(json!({
-            "name": "execute_command",
-            "title": "Run a MailCraft command",
-            "description": "Run one of MailCraft's commands (list_commands has them, each with its params) in its open window: sending, replying, moving, flagging, answering an invitation, making an event or a task… The user is asked in MailCraft's window first, unless they always allow that command: the call waits for their answer.",
-            "inputSchema": {"type": "object", "properties": {
-                "command": {"type": "string", "description": "The command's id (`mail.flag`, `event.create`…)."},
-                "params": {"type": "object", "description": "Its params, as list_commands describes them."}
-            }, "required": ["command"], "additionalProperties": false},
-            "annotations": {"title": "Run a MailCraft command", "readOnlyHint": false, "destructiveHint": true, "idempotentHint": false, "openWorldHint": true},
+            "name": "screenshot",
+            "title": "Picture of MailCraft",
+            "description": "A picture of MailCraft's window as it is now (PNG).",
+            "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false},
+            "annotations": {"title": "Picture of MailCraft", "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false},
         }));
-        tools.push(read(
-            "list_commands",
-            "MailCraft's commands",
-            "Every command MailCraft has (those whose id, label or place has `search`): id, label, where it is in the window, its params, whether it can run now, and whether agents run it without the user being asked.",
-            json!({"type": "object", "properties": {"search": {"type": "string", "description": "Words of the id, label or place."}}, "additionalProperties": false}),
-        ));
-        tools.push(read(
-            "inspect",
-            "What MailCraft shows",
-            "What MailCraft's window shows now: Mail, Calendar, People, Tasks or Notes, the folder, the search, what's selected and open, the message being written, a dialog, and the commands waiting for the user.",
-            none.clone(),
-        ));
-        tools.push(read("screenshot", "Picture of MailCraft", "A picture of MailCraft's window as it is now (PNG).", none));
         tools
     }
 

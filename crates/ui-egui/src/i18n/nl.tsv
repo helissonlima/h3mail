@@ -3111,3 +3111,31 @@ count	occurrences	keer
 	{when}, with MailCraft closed	{when}, terwijl MailCraft gesloten was
 	Your organisation set this account up for you.	Uw organisatie heeft dit account voor u ingesteld.
 	Move to another heading	Naar een andere kop verplaatsen
+# The Assistant pane.
+	API key	API-sleutel
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Accounts die u bij Bestand › Opties niet door AI-agents laat lezen, blijven erbuiten.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	Een AI die de mail van al uw accounts vindt, opruimt en ordent, en samen met u concepten schrijft. Ze leest zelf en vraagt het u hier voordat ze iets wijzigt, verzendt of verwijdert.
+	Ask about your mail	Stel een vraag over uw mail
+	Assistant	Assistent
+	Assistant settings	Instellingen van de assistent
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code is niet aangemeld. Voer claude uit in een terminal, meld u aan en vraag het opnieuw.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code is niet gevonden op deze computer. Installeer het, meld u aan en probeer het opnieuw.
+	Command: {command}	Opdracht: {command}
+	Find what I can clean up in all my inboxes	Zoek uit wat ik in al mijn postvakken kan opruimen
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini heeft de API-sleutel niet geaccepteerd. Controleer die in de instellingen van de assistent.
+	It couldn't answer: {error}	Antwoorden is niet gelukt: {error}
+	Its default	De standaard
+	Kept in the system's keychain	Bewaard in de sleutelhanger van het systeem
+	Looked through your mail	Heeft uw mail doorgekeken
+	Model	Model
+	New conversation	Nieuw gesprek
+	Suggest folders and rules for my mail	Stel mappen en regels voor mijn mail voor
+	Summarize today's mail	Vat de mail van vandaag samen
+	The service takes no more questions for now. Try again later.	De dienst neemt voorlopig geen vragen meer aan. Probeer het later opnieuw.
+	Turn on	Aanzetten
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Gebruikt de Claude Code die op deze computer is geïnstalleerd en aangemeld. Wat het van uw mail leest, gaat naar Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Gebruikt uw eigen Gemini-API-sleutel, van Google AI Studio. Wat het van uw mail leest, gaat naar Google, dat het bij een gratis sleutel mag gebruiken om zijn producten te verbeteren en door mensen mag laten bekijken.
+	Waiting for your answer	Wacht op uw antwoord
+	What can I do with your mail?	Wat kan ik met uw mail doen?
+	What needs an answer from me?	Wat heeft een antwoord van mij nodig?
+	Working…	Bezig…

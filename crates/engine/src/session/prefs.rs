@@ -49,6 +49,25 @@ pub enum ReadInPane {
     Left,
 }
 
+/// Who answers in the window's own assistant (the Assistant pane).
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum AssistantWith {
+    #[default]
+    Off,
+    /// Claude Code, installed and signed in on this computer: MailCraft starts it, and never sees
+    /// its sign-in.
+    ClaudeCode,
+    /// Google's Gemini, with the user's own API key (kept in the system's keychain).
+    Gemini,
+}
+
+/// Whether `m` may be the name of a model the assistant is asked for (empty: its default). It goes
+/// into a web address and a command line: only what names have.
+pub fn model_name_ok(m: &str) -> bool {
+    m.len() <= 80 && !m.starts_with(['-', '.']) && m.chars().all(|c| c.is_ascii_alphanumeric() || "-._".contains(c))
+}
+
 /// What Ctrl+Enter does in a message being written (issue #115): it sent at once, and a slip of
 /// the keys sent a message unfinished. It asks first, as Outlook does the first time, until the
 /// answer is kept ("Don't ask again", or File › Options › Mail); Alt+S and Send are as ever.
@@ -440,6 +459,12 @@ pub struct Prefs {
     /// The accounts kept from agents, by id: what agents read leaves them out.
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub agents_hidden: Vec<String>,
+    /// Who answers in the window's own assistant: off until one is chosen. It reaches the mail as
+    /// any other agent does, so nothing without [`Prefs::agents`].
+    pub assistant: AssistantWith,
+    /// The model it's asked for; empty: the one that provider starts with.
+    #[serde(skip_serializing_if = "String::is_empty")]
+    pub assistant_model: String,
     /// The defaults an organisation's profile gave, as given (issue #245), by setting: each is
     /// put in once, and again only when the organisation gives another, so a default the person
     /// changed stays as they left it.
@@ -712,6 +737,8 @@ impl Default for Prefs {
             agents_always: Vec::new(),
             agents_always_all: false,
             agents_hidden: Vec::new(),
+            assistant: AssistantWith::Off,
+            assistant_model: String::new(),
             org_applied: BTreeMap::new(),
             answered_invites: AnsweredInvites::Delete,
             answered_folders: BTreeMap::new(),

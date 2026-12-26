@@ -3115,3 +3115,31 @@ count	occurrences	apariții
 	{when}, with MailCraft closed	{when}, cu MailCraft închis
 	Your organisation set this account up for you.	Organizația dvs. a configurat acest cont pentru dvs.
 	Move to another heading	Mută sub alt antet
+# The Assistant pane.
+	API key	Cheie API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Conturile pe care nu le lași citite de agenții AI, în Fișier › Opțiuni, rămân în afară.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	O inteligență artificială care găsește, curăță și organizează emailurile din toate conturile tale și scrie ciorne împreună cu tine. Citește singură și te întreabă aici înainte să modifice, să trimită sau să șteargă ceva.
+	Ask about your mail	Întreabă despre emailurile tale
+	Assistant	Asistent
+	Assistant settings	Setările asistentului
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code nu este conectat. Rulează claude într-un terminal, conectează-te și întreabă din nou.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code nu a fost găsit pe acest computer. Instalează-l, conectează-te și încearcă din nou.
+	Command: {command}	Comandă: {command}
+	Find what I can clean up in all my inboxes	Găsește ce pot curăța în toate inboxurile mele
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini nu a acceptat cheia API. Verific-o în setările asistentului.
+	It couldn't answer: {error}	Nu a putut răspunde: {error}
+	Its default	Cel implicit
+	Kept in the system's keychain	Păstrată în portcheiul sistemului
+	Looked through your mail	A căutat prin emailurile tale
+	Model	Model
+	New conversation	Conversație nouă
+	Suggest folders and rules for my mail	Sugerează dosare și reguli pentru emailurile mele
+	Summarize today's mail	Rezumă emailurile de azi
+	The service takes no more questions for now. Try again later.	Serviciul nu mai primește întrebări deocamdată. Încearcă din nou mai târziu.
+	Turn on	Activează
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Folosește Claude Code instalat și conectat pe acest computer. Ce citește din emailurile tale ajunge la Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Folosește propria ta cheie API Gemini, din Google AI Studio. Ce citește din emailurile tale ajunge la Google, care, cu o cheie gratuită, poate folosi conținutul pentru a-și îmbunătăți produsele și îl poate da spre verificare unor persoane.
+	Waiting for your answer	Așteaptă răspunsul tău
+	What can I do with your mail?	Ce pot face cu emailurile tale?
+	What needs an answer from me?	Ce așteaptă un răspuns de la mine?
+	Working…	Se lucrează…

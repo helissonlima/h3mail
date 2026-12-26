@@ -467,6 +467,11 @@ pub trait Services: Sendable {
     fn text_scale(&self) -> f32 {
         1.0
     }
+    /// Who answers in the Assistant pane; none where the app can't run one (the browser), and the
+    /// pane isn't offered.
+    fn assistant(&mut self) -> Option<&mut dyn crate::assistant::Assistant> {
+        None
+    }
     /// The interface font the desktop asks for, once it's known and found (Linux and the BSDs: the
     /// one chosen in the desktop's settings), for the window to draw in from then on.
     fn take_ui_font(&mut self) -> Option<crate::theme::UiFont> {

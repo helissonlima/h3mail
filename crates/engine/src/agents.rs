@@ -14,6 +14,7 @@ use serde_json::{Value, json};
 use crate::Session;
 use crate::cmd::asking::AgentRule;
 
+pub mod assistant;
 mod binding;
 mod params;
 mod place;

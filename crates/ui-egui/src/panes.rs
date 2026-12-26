@@ -2,6 +2,7 @@
 //! the To-Do Bar, the Reminders window, the organizing menus, and the File page; and what People,
 //! Tasks and Notes list, kept between frames.
 
+pub mod assistant;
 pub mod backstage;
 pub(crate) mod calendar;
 pub(crate) mod feeds;

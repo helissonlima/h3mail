@@ -3124,3 +3124,31 @@ count	occurrences	次
 	{when}, with MailCraft closed	{when}，MailCraft 已關閉
 	Your organisation set this account up for you.	您的組織已為您設定好此帳戶。
 	Move to another heading	移至其他標題
+# The Assistant pane.
+	API key	API 金鑰
+	Accounts you keep from AI agents, in File › Options, stay out of it.	在「檔案 › 選項」中不讓 AI 代理程式讀取的帳戶不會包含在內。
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	一個 AI，可尋找、清理和整理您所有帳戶的郵件，並與您一起撰寫草稿。它會自行閱讀，但在變更、傳送或刪除任何內容之前會在這裡詢問您。
+	Ask about your mail	詢問有關郵件的問題
+	Assistant	助理
+	Assistant settings	助理設定
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code 尚未登入。請在終端機中執行 claude 並登入，然後重新提問。
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	在這部電腦上找不到 Claude Code。請安裝並登入，然後再試一次。
+	Command: {command}	命令：{command}
+	Find what I can clean up in all my inboxes	找出我所有收件匣中可以清理的內容
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini 未接受該 API 金鑰。請在助理設定中檢查。
+	It couldn't answer: {error}	無法回答：{error}
+	Its default	其預設模型
+	Kept in the system's keychain	保存在系統鑰匙圈中
+	Looked through your mail	已查看您的郵件
+	Model	模型
+	New conversation	新對話
+	Suggest folders and rules for my mail	為我的郵件建議資料夾和規則
+	Summarize today's mail	摘要今天的郵件
+	The service takes no more questions for now. Try again later.	該服務暫時不再接受提問。請稍後再試。
+	Turn on	開啟
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	使用這部電腦上已安裝並登入的 Claude Code。它讀取的郵件內容會傳送給 Anthropic。
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	使用您自己從 Google AI Studio 取得的 Gemini API 金鑰。它讀取的郵件內容會傳送給 Google；使用免費金鑰時，Google 可能將其用於改進產品並由人工審閱。
+	Waiting for your answer	正在等候您的回答
+	What can I do with your mail?	我可以為您的郵件做些什麼？
+	What needs an answer from me?	哪些郵件需要我回覆？
+	Working…	正在處理…

@@ -3116,3 +3116,31 @@ count	occurrences	előfordulás
 	{when}, with MailCraft closed	{when}, bezárt MailCraft mellett
 	Your organisation set this account up for you.	A szervezete beállította Önnek ezt a fiókot.
 	Move to another heading	Áthelyezés másik fejléc alá
+# The Assistant pane.
+	API key	API-kulcs
+	Accounts you keep from AI agents, in File › Options, stay out of it.	A Fájl › Beállítások alatt az MI-ügynökök elől elzárt fiókok kimaradnak belőle.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	Egy MI, amely megkeresi, kitakarítja és rendezi az összes fiókja leveleit, és piszkozatokat ír Önnel. Magától olvas, és itt megkérdezi Önt, mielőtt bármit módosítana, elküldene vagy törölne.
+	Ask about your mail	Kérdezzen a leveleiről
+	Assistant	Asszisztens
+	Assistant settings	Az asszisztens beállításai
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	A Claude Code nincs bejelentkezve. Futtassa a claude parancsot egy terminálban, jelentkezzen be, és kérdezzen újra.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	A Claude Code nem található ezen a számítógépen. Telepítse, jelentkezzen be, és próbálja újra.
+	Command: {command}	Parancs: {command}
+	Find what I can clean up in all my inboxes	Keresd meg, mit takaríthatok ki az összes beérkező levelem közül
+	Gemini didn't accept the API key. Check it in the assistant's settings.	A Gemini nem fogadta el az API-kulcsot. Ellenőrizze az asszisztens beállításaiban.
+	It couldn't answer: {error}	Nem tudott válaszolni: {error}
+	Its default	Az alapértelmezett
+	Kept in the system's keychain	A rendszer kulcstartójában tárolva
+	Looked through your mail	Átnézte a leveleit
+	Model	Modell
+	New conversation	Új beszélgetés
+	Suggest folders and rules for my mail	Javasolj mappákat és szabályokat a leveleimhez
+	Summarize today's mail	Foglald össze a mai leveleket
+	The service takes no more questions for now. Try again later.	A szolgáltatás egyelőre nem fogad több kérdést. Próbálja újra később.
+	Turn on	Bekapcsolás
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Az ezen a számítógépen telepített és bejelentkezett Claude Code-ot használja. Amit a leveleiből elolvas, az Anthropichoz kerül.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Az Ön saját Gemini API-kulcsát használja a Google AI Studióból. Amit a leveleiből elolvas, a Google-höz kerül, amely ingyenes kulcs esetén a termékei fejlesztésére használhatja, és emberekkel is átnézetheti.
+	Waiting for your answer	Az Ön válaszára vár
+	What can I do with your mail?	Mit tehetek a leveleivel?
+	What needs an answer from me?	Mi vár tőlem választ?
+	Working…	Dolgozik…

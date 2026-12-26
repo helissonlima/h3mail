@@ -50,8 +50,8 @@ impl MailApp {
             ui.spacing_mut().item_spacing.x = 4.0;
             // The room between the tabs and the controls at the end.
             let used = ui.min_rect().width();
-            // The Activity button's room too, while it shows.
-            let activity = if self.activity_shown_now(ui) { 34.0 } else { 0.0 };
+            // The Activity button's room too, while it shows, and the assistant's where there's one.
+            let activity = if self.activity_shown_now(ui) { 34.0 } else { 0.0 } + if self.has_assistant() { 34.0 } else { 0.0 };
             let free = full.width() - used - BAR_END - activity;
             let fits = free - 24.0 >= MIN_SEARCH_BOX;
             if self.ui.bar_two_rows == fits {
@@ -137,6 +137,9 @@ impl MailApp {
         ui.with_layout(bidi::row_from_end(Align::Center), |ui| {
             if widgets::bar_icon_button(ui, Icon::Gear, "Accounts and settings", &t).clicked() {
                 acts.push(Action::Backstage(backstage::Page::Info));
+            }
+            if self.has_assistant() && widgets::bar_icon_button(ui, Icon::Assistant, "Assistant", &t).clicked() {
+                self.toggle_assistant();
             }
             // Quick access, as Outlook's title bar: Send / Receive all folders, and Undo the
             // last move, delete, flag or category (Ctrl+Z).

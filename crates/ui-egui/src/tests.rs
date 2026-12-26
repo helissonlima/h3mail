@@ -15,7 +15,7 @@ use serde_json::json;
 
 use crate::{Dialog, MailApp, NullBackend, NullServices};
 
-const NOW: i64 = 1_791_979_200;
+pub(crate) const NOW: i64 = 1_791_979_200;
 
 /// The methods [`crate::Services`] requires, as a test's services that don't vary them have
 /// them: the clock at [`NOW`], no files picked or saved to, and a file opened without complaint.

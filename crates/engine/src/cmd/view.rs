@@ -313,6 +313,26 @@ pub(super) fn commands() -> Vec<CommandSpec> {
             Ok(json!({"always": s.prefs.agents_always}))
         }).agents_never("agents' own settings are the user's to change, in File › Options").setting("agents_always")
         .params(r#"{"allow"?: string (a command's id: agents run it without asking), "forget"?: string (one such command's id; "" for all)}"#),
+        CommandSpec::new("options.assistant", "Assistant", "File › Options › AI agents", |s, v| {
+            use crate::AssistantWith;
+            let with = match p::str(v, "with") {
+                None => s.prefs.assistant,
+                Some("off") => AssistantWith::Off,
+                Some("claudeCode") => AssistantWith::ClaudeCode,
+                Some("gemini") => AssistantWith::Gemini,
+                Some(other) => return Err(CmdError::Params(format!("`{other}`: off, claudeCode or gemini"))),
+            };
+            let model = match p::str(v, "model").map(str::trim) {
+                Some(m) if !crate::session::model_name_ok(m) => return Err(CmdError::Params(format!("`{m}` isn't a model's name"))),
+                Some(m) => m.to_string(),
+                // Another's models are its own.
+                None if with != s.prefs.assistant => String::new(),
+                None => s.prefs.assistant_model.clone(),
+            };
+            (s.prefs.assistant, s.prefs.assistant_model) = (with, model);
+            Ok(json!({"with": s.prefs.assistant, "model": s.prefs.assistant_model}))
+        }).agents_never("agents' own settings are the user's to change, in File › Options").setting("assistant")
+        .params(r#"{"with"?: "off"|"claudeCode"|"gemini" (who answers), "model"?: string ("" for the one it starts with)}"#),
         CommandSpec::new("options.answeredInvites", "After answering a meeting invitation", "File › Options › Mail", |s, v| {
             if let Some(after) = p::str(v, "after") {
                 s.prefs.answered_invites = match after {

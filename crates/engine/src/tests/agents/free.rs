@@ -33,7 +33,15 @@ fn a_command_with_no_mark_asks() {
     never.sort_unstable();
     assert_eq!(
         never,
-        ["options.agents", "options.agentsAccount", "options.agentsAlways", "options.agentsAlwaysAll", "options.agentsRun", "security.findKeys"]
+        [
+            "options.agents",
+            "options.agentsAccount",
+            "options.agentsAlways",
+            "options.agentsAlwaysAll",
+            "options.agentsRun",
+            "options.assistant",
+            "security.findKeys"
+        ]
     );
     assert!(free > 100 && asks > 250, "{free} free, {asks} asking");
     let new = crate::CommandSpec::new("made.up", "Made up", "Nowhere", |_, _| Ok(json!({})));

@@ -3116,3 +3116,31 @@ count	occurrences	occurrences
 	{when}, with MailCraft closed	{when}, MailCraft fermé
 	Your organisation set this account up for you.	Votre organisation a configuré ce compte pour vous.
 	Move to another heading	Déplacer sous un autre en-tête
+# The Assistant pane.
+	API key	Clé API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	Les comptes que vous ne laissez pas lire aux agents IA, dans Fichier › Options, restent à l'écart.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	Une IA qui trouve, nettoie et organise les messages de tous vos comptes, et rédige des brouillons avec vous. Elle lit d'elle-même et vous demande ici avant de modifier, d'envoyer ou de supprimer quoi que ce soit.
+	Ask about your mail	Posez une question sur vos messages
+	Assistant	Assistant
+	Assistant settings	Paramètres de l'assistant
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	Claude Code n'est pas connecté. Exécutez claude dans un terminal, connectez-vous et reposez votre question.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	Claude Code est introuvable sur cet ordinateur. Installez-le, connectez-vous et réessayez.
+	Command: {command}	Commande : {command}
+	Find what I can clean up in all my inboxes	Trouve ce que je peux nettoyer dans toutes mes boîtes de réception
+	Gemini didn't accept the API key. Check it in the assistant's settings.	Gemini n'a pas accepté la clé API. Vérifiez-la dans les paramètres de l'assistant.
+	It couldn't answer: {error}	Il n'a pas pu répondre : {error}
+	Its default	Celui par défaut
+	Kept in the system's keychain	Conservée dans le trousseau du système
+	Looked through your mail	A parcouru vos messages
+	Model	Modèle
+	New conversation	Nouvelle conversation
+	Suggest folders and rules for my mail	Suggère des dossiers et des règles pour mes messages
+	Summarize today's mail	Résume les messages d'aujourd'hui
+	The service takes no more questions for now. Try again later.	Le service n'accepte plus de questions pour l'instant. Réessayez plus tard.
+	Turn on	Activer
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Utilise le Claude Code installé et connecté sur cet ordinateur. Ce qu'il lit de vos messages est envoyé à Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Utilise votre propre clé API Gemini, de Google AI Studio. Ce qu'il lit de vos messages est envoyé à Google qui, avec une clé gratuite, peut s'en servir pour améliorer ses produits et le faire relire par des personnes.
+	Waiting for your answer	En attente de votre réponse
+	What can I do with your mail?	Que puis-je faire de vos messages ?
+	What needs an answer from me?	Qu'est-ce qui attend une réponse de ma part ?
+	Working…	En cours…

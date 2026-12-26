@@ -23,6 +23,7 @@ pub mod dns;
 mod exchange;
 #[cfg(test)]
 mod fakes;
+pub mod gemini;
 pub mod http;
 pub mod oauth;
 mod protocols;

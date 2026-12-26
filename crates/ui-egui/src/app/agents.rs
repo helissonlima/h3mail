@@ -57,6 +57,8 @@ pub struct AgentAsk {
     pub changed: bool,
     /// When it was first shown asked again, at the window's time: Allow waits [`ALLOW_HOLD`].
     pub held_from: Option<f64>,
+    /// The window's own assistant asked ([`MailApp::agents_refuse_assistant`] takes it back).
+    pub assistant: bool,
 }
 
 /// What agents asked of the window, and what's waiting.
@@ -103,6 +105,9 @@ struct Settling {
 /// A reply's error, refused because agents are off.
 pub const AGENTS_OFF: &str = "AI agents are turned off in MailCraft: File › Options › AI agents › Let AI agents use MailCraft";
 
+/// A reply's error, refused because the user stopped the window's assistant.
+const ASSISTANT_STOPPED: &str = "the user stopped the assistant: nothing ran";
+
 impl MailApp {
     /// Answer a request an agent sent the window: `method` with `params`, as the control channel
     /// has them.
@@ -127,7 +132,20 @@ impl MailApp {
                 self.agent_log("inspect", &Value::Null, Outcome::Read);
                 AgentAnswer::Now(Ok(self.agent_inspect()))
             }
-            "engine.execute" => self.agent_execute(&text("command"), params.get("params").cloned().unwrap_or_else(|| json!({}))),
+            "engine.execute" => {
+                let assistant = params.get("assistant").and_then(Value::as_bool) == Some(true);
+                // One of its commands on its way as it was stopped.
+                if assistant && !self.ui.assistant.running {
+                    return AgentAnswer::Now(Err(ASSISTANT_STOPPED.into()));
+                }
+                let answer = self.agent_execute(&text("command"), params.get("params").cloned().unwrap_or_else(|| json!({})));
+                if let AgentAnswer::Asking(ticket) = answer
+                    && let Some(a) = self.ui.agents.asks.iter_mut().find(|a| a.ticket == ticket)
+                {
+                    a.assistant = assistant;
+                }
+                answer
+            }
             other => AgentAnswer::Now(Err(format!("unknown method `{other}`"))),
         }
     }
@@ -195,7 +213,8 @@ impl MailApp {
         if command == "compose.send" && self.session.compose.is_none() {
             return AgentAnswer::Now(Err("nothing to send: no message is being written".into()));
         }
-        let ask = AgentAsk { ticket, command: command.to_string(), label, params, shown, about, binds, changed: false, held_from: None };
+        let ask =
+            AgentAsk { ticket, command: command.to_string(), label, params, shown, about, binds, changed: false, held_from: None, assistant: false };
         self.ui.agents.asks.push(ask);
         AgentAnswer::Asking(ticket)
     }
@@ -534,6 +553,15 @@ impl MailApp {
     pub fn agents_refuse_all(&mut self, why: &str) {
         for ask in std::mem::take(&mut self.ui.agents.asks) {
             self.ui.agents.decided.push((ask.ticket, Err(why.to_string())));
+        }
+    }
+
+    /// The commands the window's assistant asked to run and the user hasn't answered are refused:
+    /// it was stopped.
+    pub(crate) fn agents_refuse_assistant(&mut self) {
+        let agents = &mut self.ui.agents;
+        for ask in agents.asks.extract_if(.., |a| a.assistant) {
+            agents.decided.push((ask.ticket, Err(ASSISTANT_STOPPED.to_string())));
         }
     }
 

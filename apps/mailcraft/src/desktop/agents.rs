@@ -37,7 +37,7 @@ const ASK_WAIT: Duration = Duration::from_secs(600);
 /// The data folder the token file goes in, for `craft-control`'s [`craft_control::auth::App`].
 static DATA: OnceLock<PathBuf> = OnceLock::new();
 
-fn app() -> craft_control::auth::App {
+pub(super) fn app() -> craft_control::auth::App {
     craft_control::auth::App {
         name: "MailCraft",
         data_dir: || DATA.get().cloned(),

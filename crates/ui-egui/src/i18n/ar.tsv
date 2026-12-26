@@ -3120,3 +3120,31 @@ count	occurrences	مرات
 	{when}, with MailCraft closed	{when}، وMailCraft مغلق
 	Your organisation set this account up for you.	أعدّت مؤسستك هذا الحساب لك.
 	Move to another heading	نقل إلى عنوان آخر
+# The Assistant pane.
+	API key	مفتاح API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	الحسابات التي لا تسمح لوكلاء الذكاء الاصطناعي بقراءتها، في ملف › خيارات، تبقى خارج ذلك.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	ذكاء اصطناعي يبحث في بريد كل حساباتك وينظّفه ويرتّبه، ويكتب المسودات معك. يقرأ من تلقاء نفسه، ويسألك هنا قبل أن يغيّر أي شيء أو يرسله أو يحذفه.
+	Ask about your mail	اسأل عن بريدك
+	Assistant	المساعد
+	Assistant settings	إعدادات المساعد
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	لم يتم تسجيل الدخول إلى Claude Code. شغّل claude في الطرفية، وسجّل الدخول، ثم اسأل مجددًا.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	لم يُعثر على Claude Code على هذا الكمبيوتر. ثبّته وسجّل الدخول ثم حاول مجددًا.
+	Command: {command}	الأمر: {command}
+	Find what I can clean up in all my inboxes	ابحث عمّا يمكنني تنظيفه في كل علب الوارد لدي
+	Gemini didn't accept the API key. Check it in the assistant's settings.	لم يقبل Gemini مفتاح API. تحقق منه في إعدادات المساعد.
+	It couldn't answer: {error}	تعذّرت الإجابة: {error}
+	Its default	النموذج الافتراضي
+	Kept in the system's keychain	محفوظ في سلسلة مفاتيح النظام
+	Looked through your mail	اطّلع على بريدك
+	Model	النموذج
+	New conversation	محادثة جديدة
+	Suggest folders and rules for my mail	اقترح مجلدات وقواعد لبريدي
+	Summarize today's mail	لخّص بريد اليوم
+	The service takes no more questions for now. Try again later.	لا تقبل الخدمة مزيدًا من الأسئلة حاليًا. حاول مجددًا لاحقًا.
+	Turn on	تشغيل
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	يستخدم Claude Code المثبّت على هذا الكمبيوتر والمسجّل الدخول إليه. ما يقرؤه من بريدك يُرسل إلى Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	يستخدم مفتاح API الخاص بك لخدمة Gemini من Google AI Studio. ما يقرؤه من بريدك يُرسل إلى Google، التي قد تستخدمه مع المفتاح المجاني لتحسين منتجاتها وقد يراجعه أشخاص.
+	Waiting for your answer	في انتظار إجابتك
+	What can I do with your mail?	ماذا يمكنني أن أفعل ببريدك؟
+	What needs an answer from me?	ما الذي يحتاج إلى رد مني؟
+	Working…	جارٍ العمل…

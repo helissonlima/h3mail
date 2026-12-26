@@ -3116,3 +3116,31 @@ count	occurrences	ocorrências
 	{when}, with MailCraft closed	{when}, com o MailCraft fechado
 	Your organisation set this account up for you.	Sua organização configurou esta conta para você.
 	Move to another heading	Mover para outro cabeçalho
+# The Assistant pane.
+	API key	Chave de API
+	Accounts you keep from AI agents, in File › Options, stay out of it.	As contas que você não deixa os agentes de IA lerem, em Arquivo › Opções, ficam de fora.
+	An AI that finds, cleans up and organizes the mail of all your accounts, and writes drafts with you. It reads on its own, and asks you here before it changes, sends or deletes anything.	Uma IA que encontra, limpa e organiza os emails de todas as suas contas e escreve rascunhos com você. Ela lê por conta própria e pergunta a você aqui antes de alterar, enviar ou excluir qualquer coisa.
+	Ask about your mail	Pergunte sobre seus emails
+	Assistant	Assistente
+	Assistant settings	Configurações do assistente
+	Claude Code isn't signed in. Run claude in a terminal, sign in, and ask again.	O Claude Code não está conectado. Execute claude em um terminal, entre na sua conta e pergunte de novo.
+	Claude Code wasn't found on this computer. Install it, sign in, and try again.	O Claude Code não foi encontrado neste computador. Instale-o, entre na sua conta e tente de novo.
+	Command: {command}	Comando: {command}
+	Find what I can clean up in all my inboxes	Encontre o que posso limpar em todas as minhas caixas de entrada
+	Gemini didn't accept the API key. Check it in the assistant's settings.	O Gemini não aceitou a chave de API. Confira-a nas configurações do assistente.
+	It couldn't answer: {error}	Não foi possível responder: {error}
+	Its default	O padrão dele
+	Kept in the system's keychain	Guardada no chaveiro do sistema
+	Looked through your mail	Consultou seus emails
+	Model	Modelo
+	New conversation	Nova conversa
+	Suggest folders and rules for my mail	Sugira pastas e regras para meus emails
+	Summarize today's mail	Resuma os emails de hoje
+	The service takes no more questions for now. Try again later.	O serviço não aceita mais perguntas por enquanto. Tente de novo mais tarde.
+	Turn on	Ativar
+	Uses the Claude Code installed and signed in on this computer. What it reads of your mail goes to Anthropic.	Usa o Claude Code instalado e conectado neste computador. O que ele lê dos seus emails vai para a Anthropic.
+	Uses your own Gemini API key, from Google AI Studio. What it reads of your mail goes to Google, which with a free key may use it to improve its products and have people review it.	Usa sua própria chave de API do Gemini, do Google AI Studio. O que ele lê dos seus emails vai para o Google, que, com uma chave gratuita, pode usar isso para melhorar os produtos dele e permitir que pessoas o revisem.
+	Waiting for your answer	Aguardando sua resposta
+	What can I do with your mail?	O que posso fazer com seus emails?
+	What needs an answer from me?	O que precisa de uma resposta minha?
+	Working…	Trabalhando…
